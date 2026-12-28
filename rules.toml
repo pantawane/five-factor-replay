@@ -1,0 +1,24 @@
+symbol = "GOOG"
+initial_cash_usd = 100000.00
+monthly_target = 0.005
+cost_bps_per_side = 10
+risk_fraction = 0.005
+stop_fraction = 0.04
+entry_weight_cap = 0.20
+opening_premium_cap = 0.02
+halt_drawdown = 0.10
+entry_score = 2
+exit_score = 0
+
+trend_sessions = 50
+trend_threshold = 0.01
+momentum_sessions = 10
+momentum_threshold = 0.02
+recent_range_sessions = 5
+prior_range_sessions = 20
+quiet_ratio = 0.80
+wide_ratio = 1.25
+volume_sessions = 20
+volume_ratio = 1.50
+gap_sessions = 10
+gap_threshold = 0.005

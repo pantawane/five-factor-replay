@@ -1,0 +1,22 @@
+[project]
+name = "five-factor-replay"
+version = "0.1.0"
+description = "Offline replay of simulated five-factor trading decisions"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[dependency-groups]
+dev = ["pandas-market-calendars", "pytest", "ruff"]
+browser = ["playwright"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-m 'not browser' --strict-markers"
+markers = ["browser: checks the local HTML report in Chrome"]
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+extend-select = ["I"]

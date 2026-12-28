@@ -1,0 +1,43 @@
+{
+  "algorithm": "SHA-256",
+  "artifacts": [
+    "decisions.csv",
+    "orders.csv",
+    "trades.csv",
+    "equity.csv",
+    "periods.csv",
+    "scenarios.csv",
+    "metrics.json",
+    "manifest.json",
+    "index.html"
+  ],
+  "block": "dev",
+  "css_sha256": "d08cd2f3d2b98cd3bc61b05412baeddf6251da728d5f0530c7635806fb1b24ef",
+  "hashes": {
+    "decisions.csv": "59d66a81666e5b28b34977390a243b76462c46de84192d55c10607707089f15e",
+    "equity.csv": "4fd9f72ceddae1bb49a45e9a0048e3e4528db2acbe17418afe061e52385d9115",
+    "index.html": "8931a96d4cb5fc10a8fade21be69f9cb11a901392675fc1ad1e4bba29a1ca610",
+    "manifest.json": "e6fc3c8e46e738833f3be496361074e1ee61548122156d0b32dd20cb10613acf",
+    "metrics.json": "35868bf6df6833050e6f85a32051a14604ed33f7adc521c2e05db437fdede776",
+    "orders.csv": "11b2a00eeb178951ca72284374bd20ba4b510a8eade4cd90b9ebda28c6f98e76",
+    "periods.csv": "d80ff8eef36c1c56467e69dc7a16538684fb583010cf3215cb65373ef7396fbc",
+    "scenarios.csv": "d48322d71bcf8359f19f94868f1763e57358660352551e8534874e2947ca5b00",
+    "trades.csv": "105f121934e5b88089363b8ebec5de21c3462ba18335ab0bb86f1271c401a328"
+  },
+  "label": "dev",
+  "provenance": {
+    "engine_id": "d484b6438bceb6975fbc1895987d97de5c0011f713f3bccabbda76b24987dad8",
+    "inputs": {
+      "data/dev.csv": "6fab36111c11778036b1302e289d4d8e2b5cfc522bd9ce63c406860ad73c409e",
+      "data/dev.manifest.json": "d0fcfcb9ee353e67174d129f1abbd0a05861beb657d9b49820842e75c72f7f08",
+      "data/dev.sessions.csv": "a26d80d779cb7feb1290a2b2c26cd643bb2b851f624b65eff2e2d71b3412073d",
+      "data/history.csv": "0b218a9bd140365a772cce8efad2044337aa7d7c5402515db719a029ef2785fb",
+      "data/history.manifest.json": "6695301ed1a1c6837b34bc3e45d2f16131010e4876ee606265113b1da0846b9f",
+      "data/history.sessions.csv": "3f68467d9aadbf5b8b695b3eff6d98ade19df91df5a65620d86934b330351397"
+    },
+    "rules_sha256": "d5563367625339d09effbd502dc95b33c9c9073d9fa0adb23cb1ca193f5cf1ed",
+    "spec_sha256": "ddc4fe278d0b51b4cb37dbf75cec15b22ad7ab0014db1d19b3a857ed665ec00b"
+  },
+  "renderer_sha256": "3cc2d4d9d838ce6e8aa1139743e9d9af445a3982308ff80b1ea74c700e6b9111",
+  "self_hash": "Hash sorted two-space UTF-8 JSON with LF, omitting hashes.manifest.json"
+}

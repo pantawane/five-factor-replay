@@ -1,0 +1,37 @@
+# Python environments and local checks
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.superpowers/
+
+# Credentials and private work
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets/
+private/
+*.log
+
+# Unreleased inputs, local replays and drafts
+/data/raw/
+/data/private/
+/data/*.gz
+/data/*.zip
+/practice/
+/practice.toml
+/reproductions/
+/recordings/
+/submission/drafts/
+*.mp4
+*.webm
+*.mov
+
+# Local audit detail and prior development renders
+/protocol/access.jsonl
+/results/dev-previous-*/
