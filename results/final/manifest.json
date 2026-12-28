@@ -1,0 +1,50 @@
+{
+  "algorithm": "SHA-256",
+  "artifacts": [
+    "decisions.csv",
+    "orders.csv",
+    "trades.csv",
+    "equity.csv",
+    "periods.csv",
+    "scenarios.csv",
+    "metrics.json",
+    "manifest.json",
+    "index.html"
+  ],
+  "block": "final",
+  "css_sha256": "d08cd2f3d2b98cd3bc61b05412baeddf6251da728d5f0530c7635806fb1b24ef",
+  "hashes": {
+    "decisions.csv": "3c551da475e9122eabe87d04fe9ee75ad5e429acbbcc56db70df3c04c15dc32a",
+    "equity.csv": "d3fc2e9e4594fe2d9a546953391884a04ba8cc7c4105f06a4a97cac7ed0dde0b",
+    "index.html": "1fcd0ebd7c1ffa772241b42d72778183280ed36981103c11e9bb697811de9784",
+    "manifest.json": "82357b109e2318955878a57b6ef3b234bea425108cee717a0def2116c640da97",
+    "metrics.json": "024315659f721874920308200f348d26eca14cf4d04d7ba9175496176070c524",
+    "orders.csv": "b3fefd735a0c580014212bfda5126855dab365ef7c7a2e22d269b3e629b90e3a",
+    "periods.csv": "8b8bb5ab6f040598cc498acc50445cc04b120e1b634d880037a8225eac0af340",
+    "scenarios.csv": "d3329149929f95e657d6662499f3cbc68aa883177c6433fcf42b26050c9fe648",
+    "trades.csv": "e3b2a545df490af938e8b5d2530b6f769fab03008722adb0b24e3ce9c837ee52"
+  },
+  "label": "final",
+  "provenance": {
+    "engine_id": "d484b6438bceb6975fbc1895987d97de5c0011f713f3bccabbda76b24987dad8",
+    "freeze_sha256": "318bfbb2f50aa6f962fd39c58f0ca0ea1f9d00ba559072b816aab0f18cba18a8",
+    "inputs": {
+      "data/dev.csv": "6fab36111c11778036b1302e289d4d8e2b5cfc522bd9ce63c406860ad73c409e",
+      "data/dev.manifest.json": "d0fcfcb9ee353e67174d129f1abbd0a05861beb657d9b49820842e75c72f7f08",
+      "data/dev.sessions.csv": "a26d80d779cb7feb1290a2b2c26cd643bb2b851f624b65eff2e2d71b3412073d",
+      "data/final/final.csv": "fd3d30ebf6388538b1470afef955eb4b0063b268812c30736adb6b74b0804161",
+      "data/final/final.manifest.json": "099ee8d46a9cf45ae7d32e69fb06bb97459e9564bbbc3d5ce5d1a8fc4fd53279",
+      "data/final/final.sessions.csv": "4c83788ee9aab8fe9b6f81125e9d4bc788e3e7d29d1daa2509ffda9df8c9b08f",
+      "data/history.csv": "0b218a9bd140365a772cce8efad2044337aa7d7c5402515db719a029ef2785fb",
+      "data/history.manifest.json": "6695301ed1a1c6837b34bc3e45d2f16131010e4876ee606265113b1da0846b9f",
+      "data/history.sessions.csv": "3f68467d9aadbf5b8b695b3eff6d98ade19df91df5a65620d86934b330351397",
+      "data/validation/validation.csv": "51f778d33e12092d26ab2359f4623442f280aef94bf31c42fe9438637754fc9f",
+      "data/validation/validation.manifest.json": "05c67a6f0db26c7632a44cf5c273d98aa3d1e9f5bba83505aef38584777c0bed",
+      "data/validation/validation.sessions.csv": "fb81f7d7a9994045d199ef07fbaff1f440bc113816ffbdb39ea9a57d9c1c2e03"
+    },
+    "rules_sha256": "d5563367625339d09effbd502dc95b33c9c9073d9fa0adb23cb1ca193f5cf1ed",
+    "spec_sha256": "ddc4fe278d0b51b4cb37dbf75cec15b22ad7ab0014db1d19b3a857ed665ec00b"
+  },
+  "renderer_sha256": "3cc2d4d9d838ce6e8aa1139743e9d9af445a3982308ff80b1ea74c700e6b9111",
+  "self_hash": "Hash sorted two-space UTF-8 JSON with LF, omitting hashes.manifest.json"
+}
