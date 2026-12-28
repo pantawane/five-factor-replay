@@ -1,0 +1,96 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 5500 >>
+stream
+BT /Helvetica-Bold 13 Tf 36 742 Td (Five-Factor Replay — Design & AI Disclosure) Tj ET
+BT /Helvetica 7.5 Tf 36 730 Td (One-page design summary · GOOG · Nasdaq · 2005-2012 raw unadjusted OHLCV · Simulation only · Not investment advice) Tj ET
+q 0.19 0.30 0.46 rg 36.00 716.00 261.00 20.00 re f S Q
+BT /Helvetica-Bold 9.0 Tf 43.00 727.00 Td (1 · Question & data) Tj ET
+BT /Helvetica 7.0 Tf 43.00 714.00 Td (Question: Can a deterministic, long-only, five-factor daily voting) Tj ET
+BT /Helvetica 7.0 Tf 43.00 705.60 Td (system on GOOG \(Nasdaq, raw unadjusted OHLCV, 2005-2012\) outperform) Tj ET
+BT /Helvetica 7.0 Tf 43.00 697.20 Td (after costs and risk controls?) Tj ET
+BT /Helvetica 7.0 Tf 43.00 686.30 Td (Scope: Simulation only: no real money, no server, no ML, no live) Tj ET
+BT /Helvetica 7.0 Tf 43.00 677.90 Td (feed, no shorting.) Tj ET
+BT /Helvetica 7.0 Tf 43.00 667.00 Td (Data: GOOG raw unadjusted daily Open/High/Low/Close/Volume \(Adj) Tj ET
+BT /Helvetica 7.0 Tf 43.00 658.60 Td (Close excluded\), Quandl WIKI via pinned Bokeh sampledata commit) Tj ET
+BT /Helvetica 7.0 Tf 43.00 650.20 Td (d15511fb, archive SHA-256 5abadf99...) Tj ET
+BT /Helvetica 7.0 Tf 43.00 639.30 Td (Splits: history 2005 \(252, warm-up\), dev 2006-09 \(1,007\),) Tj ET
+BT /Helvetica 7.0 Tf 43.00 630.90 Td (validation 2010 \(252\), final 2011-12 \(502 rows, 24 monthly) Tj ET
+BT /Helvetica 7.0 Tf 43.00 622.50 Td (observations\). $100,000 fresh capital per scored block.) Tj ET
+BT /Helvetica 7.0 Tf 43.00 611.60 Td (Calendar: US Nasdaq sessions incl. the 2007-01-02 closure;) Tj ET
+BT /Helvetica 7.0 Tf 43.00 603.20 Td (non-overlapping chronological blocks.) Tj ET
+q 0.46 0.30 0.19 rg 315.00 716.00 261.00 20.00 re f S Q
+BT /Helvetica-Bold 9.0 Tf 322.00 727.00 Td (2 · Five votes & risk controls) Tj ET
+BT /Helvetica 7.0 Tf 322.00 714.00 Td (Votes: \(close t only, no future data\) F1 trend, F2 momentum, F3) Tj ET
+BT /Helvetica 7.0 Tf 322.00 705.60 Td (range stability, F4 volume confirmation \(close vs prior close\), F5) Tj ET
+BT /Helvetica 7.0 Tf 322.00 697.20 Td (rejected gaps.) Tj ET
+BT /Helvetica 7.0 Tf 322.00 686.30 Td (Decision: Flat -> BUY if score >= +2; long -> SELL if score <= 0) Tj ET
+BT /Helvetica 7.0 Tf 322.00 677.90 Td (else HOLD. entry_score=+2, exit_score=0. No same-day re-entry after) Tj ET
+BT /Helvetica 7.0 Tf 322.00 669.50 Td (exit.) Tj ET
+BT /Helvetica 7.0 Tf 322.00 658.60 Td (Risk: 0.50% trade risk, 4% stop, 20% entry cap, 10% drawdown halt) Tj ET
+BT /Helvetica 7.0 Tf 322.00 650.20 Td (\(latched\), 10 bps per side costs. Quantity fixed at decision close) Tj ET
+BT /Helvetica 7.0 Tf 322.00 641.80 Td (before next open; both cost sides on fills.) Tj ET
+BT /Helvetica 7.0 Tf 322.00 630.90 Td (Notes: F1/F2 overlap counted; F3 prefers calm declines; F4 offsets) Tj ET
+BT /Helvetica 7.0 Tf 322.00 622.50 Td (wide breakouts. Whole-share sizing; stop and target from locked) Tj ET
+BT /Helvetica 7.0 Tf 322.00 614.10 Td (rules.toml.) Tj ET
+q 0.19 0.46 0.30 rg 36.00 367.00 261.00 20.00 re f S Q
+BT /Helvetica-Bold 9.0 Tf 43.00 378.00 Td (3 · Headline result ? final block) Tj ET
+BT /Helvetica 7.0 Tf 43.00 365.00 Td (Base: +3.35% \(+$3,349.16\), 15 trades, 53.33% win rate \(8 wins\),) Tj ET
+BT /Helvetica 7.0 Tf 43.00 356.60 Td (1.27% max drawdown \(peak 2012-01-04, trough 2012-05-17\), costs) Tj ET
+BT /Helvetica 7.0 Tf 43.00 348.20 Td ($350.23, no halt triggered.) Tj ET
+BT /Helvetica 7.0 Tf 43.00 337.30 Td (Exposure: 36.25% of sessions; mean exposed weight 11.87%.) Tj ET
+BT /Helvetica 7.0 Tf 43.00 328.90 Td (Fixed-allocation benchmark +1.96% at ~11.92% weight.) Tj ET
+BT /Helvetica 7.0 Tf 43.00 318.00 Td (Buy & hold: +16.47% \(+$16,473.31\), 25.62% max drawdown. Cost 0 bps) Tj ET
+BT /Helvetica 7.0 Tf 43.00 309.60 Td (+3.88%; cost 20 bps +2.85%. Monthly +0.50% target tracked per) Tj ET
+BT /Helvetica 7.0 Tf 43.00 301.20 Td (period.) Tj ET
+BT /Helvetica 7.0 Tf 43.00 290.30 Td (Weaknesses: Single stock, survivor bias, no) Tj ET
+BT /Helvetica 7.0 Tf 43.00 281.90 Td (dividends/interest/taxes; no tuning or rule changes after the) Tj ET
+BT /Helvetica 7.0 Tf 43.00 273.50 Td (freeze.) Tj ET
+q 0.40 0.20 0.40 rg 315.00 367.00 261.00 20.00 re f S Q
+BT /Helvetica-Bold 9.0 Tf 322.00 378.00 Td (4 · Exclusions & AI-use record) Tj ET
+BT /Helvetica 7.0 Tf 322.00 365.00 Td (Excluded: shorting, leverage, ML, server/backend, real money,) Tj ET
+BT /Helvetica 7.0 Tf 322.00 356.60 Td (partial fills and tick modeling.) Tj ET
+BT /Helvetica 7.0 Tf 322.00 345.70 Td (Frozen: replay/*, tools/prepare.py, rules.toml, pyproject.toml,) Tj ET
+BT /Helvetica 7.0 Tf 322.00 337.30 Td (uv.lock at revision 2411161...; no strategy parameter, threshold,) Tj ET
+BT /Helvetica 7.0 Tf 322.00 328.90 Td (or rules.toml change.) Tj ET
+BT /Helvetica 7.0 Tf 322.00 318.00 Td (AI corrections: disclosed fixes: benchmark timing and day-one cash,) Tj ET
+BT /Helvetica 7.0 Tf 322.00 309.60 Td (buy suppression, pivotal counting, factor explanations rebuilt from) Tj ET
+BT /Helvetica 7.0 Tf 322.00 301.20 Td (existing votes.) Tj ET
+BT /Helvetica 7.0 Tf 322.00 290.30 Td (Rejected: tuning, threshold edits, rules.toml changes,) Tj ET
+BT /Helvetica 7.0 Tf 322.00 281.90 Td (optimizer/ML. Reproduction: py -3.12 -m replay reproduce --block) Tj ET
+BT /Helvetica 7.0 Tf 322.00 273.50 Td (final -> exit 0, zero byte mismatches.) Tj ET
+BT /Helvetica 7.0 Tf 322.00 262.60 Td (Private: protocol/access.jsonl and) Tj ET
+BT /Helvetica 7.0 Tf 322.00 254.20 Td (results/final/evidence-2026-12-28/ excluded from publication.) Tj ET
+
+endstream
+
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000326 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5949
+%%EOF
