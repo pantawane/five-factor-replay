@@ -34,4 +34,7 @@ private/
 
 # Local audit detail and prior development renders
 /protocol/access.jsonl
+/protocol/*.attempt
+/results/final/evidence-*/
+/memory/t8-prompt.md
 /results/dev-previous-*/

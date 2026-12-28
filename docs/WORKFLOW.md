@@ -83,19 +83,19 @@ Existing Codex terminal, browser, PDF and GitHub capabilities suffice. Web searc
 
 ## Explain it to a recruiter
 
-**Short demo proposal, 100 seconds unless the portal specifies otherwise**
+### Short submission demo
 
-| Time | On screen and spoken point |
-|---|---|
-| 0–12 s | State the question, stock, historical dates, split and simulation-only scope |
-| 12–35 s | Expand one entry. Explain all five votes, why the gap matters, score and next-open timing |
-| 35–52 s | Trace quantity, both costs, actual exit and a loss. Explain why an opening gap can exceed the budget |
-| 52–76 s | Show net results, time and capital invested versus buy-and-hold, win count, drawdown and monthly target misses. Explain month-end marks |
-| 76–92 s | Show one pivotal vote, how exposure changed when removed and the doubled-cost result. Identify ties and avoid causal claims |
-| 92–100 s | State one limitation, one actual AI correction and where to reproduce the run |
+Aim for about two minutes. The brief reserves 15 minutes for the finalist call. Open `results/final/index.html`, a CMD window in the repository root and the one-page proposal before recording. Hide other windows, private paths and notifications. Use these talking points in your own words.
 
-**One-page allocation** — top quarter for question, data and design. Next quarter for votes and risk, including F1/F2 overlap and how a quiet decline can earn a positive F3 or a wide breakout can offset F4. Next quarter for one headline result, effective exposure, halt arithmetic and weaknesses. Last quarter for exclusions and the real AI log. Omit live trading because the brief forbids real money, shorting due to borrow assumptions, ML because a short historical series makes tuning difficult to defend, and a server because the evidence can run offline. Verify a single legible page.
+| Time | Show | Suggested narration |
+|---|---|---|
+| 0:00-0:15 | Dashboard header | I tested whether five daily votes could beat buying and holding Google stock after costs. I used 2005 for warm-up, 2006 through 2009 to develop the system, 2010 to validate it and 2011 through 2012 for the frozen test. All trades are simulated. |
+| 0:15-0:40 | Trades, expand T-0001 | At the January 3 close, trend was neutral. Momentum and calmer ranges each voted plus one. Volume and rejected gaps were neutral. Two points qualified. I sized 19 shares with a $500 planned risk budget. The buy filled the next morning at $605.62. A zero score led to a January 7 exit at $615.91, earning $172.30 after fees. |
+| 0:40-0:56 | T-0003 and risk controls | Here price actually rose 17 cents per share, but fees turned the trade into a $19.96 loss. I model 10 basis points on each side, a 4% stop and a 10% drawdown halt. An opening gap can exceed a planned loss limit. |
+| 0:56-1:20 | Targets, then ten scenarios | Eight of 15 trades won. After $350.23 in costs, the return was 3.35%. Only four months out of 24 met the half-percent goal. Buy-and-hold earned 16.47%. My drawdown was 1.27% versus 25.62%, but I averaged just 4.30% invested. Holding cash mattered. |
+| 1:20-1:43 | Five-factor sensitivity | A flat close can hide a recovery from a weak open. The rejected-gap vote captures that. Removing it actually improved returns to 3.59%. Removing momentum cut returns to 1.27%. These changes affect the whole trade path. I kept the rules frozen. Doubling fees left a 2.85% return. |
+| 1:43-2:00 | Proposal, then run `py -3.12 -m replay reproduce --block final` | AI helped with design, code and tests. We corrected an early benchmark timing error so both strategies could first enter on the same morning. This verifies the report byte for byte. One stock and 15 trades are too little evidence to generalize. |
 
-For clean replay verify `py -3.12 --version` in CMD, then test both a Windows clone and a ZIP outside the synchronized workspace. Allow network only for authorized preparation and dependency setup. Confirm replay leaves Git status clean.
+Play the recording through, check text size and sound, and verify the share link signed out before submission.
 
 **15-minute rehearsal** — 2 minutes to explain the system, 3 to follow one order through source files, 3 to defend time separation and costs, 4 to change the entry threshold from +2 to +3 in a disposable development configuration with an updated boundary test, 2 to compare development decisions and 1 to explain limitations. Keep the submitted configuration, report and test period unchanged. Practice answering why a negative result can still support a sound engineering submission.

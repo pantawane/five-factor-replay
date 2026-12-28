@@ -1,4 +1,10 @@
-# Dumroo #1 · Planning before building
+# Five-Factor Replay
+
+Start with the [release README](README.md), [one-page proposal](submission/design-and-ai.pdf) and [current handoff](docs/HANDOFF.md). Open `results/final/index.html` locally. Use `py -3.12 -m replay reproduce --block final` to verify the published result.
+
+## Original planning notes
+
+The following is a historical record. Its approval prompts and status predate the release.
 
 **Status on 27 Dec 2026 — planning only.** No application, generated data, test results, commits or submission yet. Proposed repository name **five-factor-replay**. The project will let a judge pick a trade, see the five votes available that evening, follow the next session's execution and reconcile the result after costs.
 
